@@ -16,7 +16,7 @@
 
 ### Adosia Spaceprinter Lite
 
-[Catalyst Milestone 1]https://youtu.be/IFAR2b-xENU
+[Catalyst Milestone 1](https://youtu.be/IFAR2b-xENU)
 
 # Community Appearances
 

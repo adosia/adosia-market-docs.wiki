@@ -11,6 +11,13 @@
 # [Profiles for Operators]
 The Adosia Marketplace empowers 3D printer operators the means to create additional income via utilization of idle Operator machinery. Adosia Operators are encouraged to utilize Operator Profiles within the Adosia Marketplace to aid in effectively promoting Operator service offerings to Adosia marketplace users. Adosia Operator Profiles enable Operators a unique platform where Operators are able to effectively differentiate their relevant service offerings.
 
+Adosia Operators can utilize Operator Profiles to highlight their business capabilities, strengths and serviceable geographies - as well as exhibit operator capabilities along with any prior work performed via supplemental text and imagery.
+
+
 # [Fully Automated Shipping Integration]
 
+Adosia's Fully Automated Shipping Integration drastically improves the UX of the Adosia Marketplace via enabling Operators the means to easily integrate shipping into their fulfillment model. This feature will enable Adosia Operators to easily create, purchase and print shipping labels for any Adosia Marketplace order the Adosia Operator chooses to service and fulfill.
+
+
 # [Guild Networks]
+

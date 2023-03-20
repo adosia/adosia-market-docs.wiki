@@ -22,3 +22,11 @@ Adosia's Fully Automated Shipping Integration drastically improves the UX of the
 # [Guild Networks]
 
 Adosia Guild Networks are extremely critical to instilling confidence with both Adosia Marketplace designers and end-users / customers. The concept of Guild Networks extends from the desire of product designers to maintain a standard of quality which can be applied to operators engaging in providing fulfillment for the relevant project. Adosia Operators will be able to join various Network Guilds (as permissioned) by each relevant guild creator as a means to maintain quality control as applicable to any given project initiative.
+
+# [Transfer of Design Rights]
+Adosia Marketplace Designers providing product designs to the Adosia Marketplace are able to sell or transfer the rights to monetize manufacturing of their relevant designs, therefore effectively enabling a decentralized transfer of intellectual property rights.
+
+
+# [Management/Priority Queueing]
+
+Priority queueing within the Adosia Marketplace is essential to ensuring a fair distribution of in-demand jobs across readily-available (eager) Adosia Operators. Priority queueing enabled Adosia Operators a fair means to compete with other Operators participating within the Adosia Marketplace.

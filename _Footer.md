@@ -21,3 +21,4 @@ Adosia's Fully Automated Shipping Integration drastically improves the UX of the
 
 # [Guild Networks]
 
+Adosia Guild Networks are extremely critical to instilling confidence with both Adosia Marketplace designers and end-users / customers. The concept of Guild Networks extends from the desire of product designers to maintain a standard of quality which can be applied to operators engaging in providing fulfillment for the relevant project. Adosia Operators will be able to join various Network Guilds (as permissioned) by each relevant guild creator as a means to maintain quality control as applicable to any given project initiative.

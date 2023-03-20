@@ -27,6 +27,6 @@ Adosia Guild Networks are extremely critical to instilling confidence with both 
 Adosia Marketplace Designers providing product designs to the Adosia Marketplace are able to sell or transfer the rights to monetize manufacturing of their relevant designs, therefore effectively enabling a decentralized transfer of intellectual property rights.
 
 
-# [Management/Priority Queueing]
+# [Management / Priority Queueing]
 
 Priority queueing within the Adosia Marketplace is essential to ensuring a fair distribution of in-demand jobs across readily-available (eager) Adosia Operators. Priority queueing enabled Adosia Operators a fair means to compete with other Operators participating within the Adosia Marketplace.

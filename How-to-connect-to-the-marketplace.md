@@ -149,15 +149,16 @@ Click the Dapp connection button in red to enable this wallet for dapp connectio
 
 
 # Connect to Adosia testnet marketplace 
--Go to (https://adosia.market/)
--Connect Wallet, click on button in the upper righthand corner “Connect Wallet”
+* Go to (https://adosia.market/)
+* Connect Wallet, click on button in the upper righthand corner “Connect Wallet”
+_In order to complete the next steps you will need a crypto wallet and test ADA (Cardano native assets) in the wallet._
 
 Select which wallet you would like to connect. 
 
 ![image28](https://user-images.githubusercontent.com/97716470/227998821-3daf3b23-00e8-4cea-bf42-0e2e8e959e1c.png)
 
 
-*** Disclaimer: In order to complete the next steps you will need a crypto wallet and test ADA (Cardano native assets) in the wallet. 
+In order to complete the next steps you will need a crypto wallet and test ADA (Cardano native assets) in the wallet. 
 
 ![image26](https://user-images.githubusercontent.com/97716470/227999015-a9d2de19-c918-4552-bfdd-6e945df217d1.png)
 

@@ -3,7 +3,8 @@
 
 ## Uploading files to IPFS
 
-## Click on "Start Selling" on the website header 
+## Start Selling
+Click on "Start Selling" on the website header \
 ![image](https://user-images.githubusercontent.com/97716470/228007417-332fff2f-cb50-47eb-b6ff-a7fe6467c983.png)
 
 Select the desired category of the object you are uploading \

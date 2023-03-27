@@ -23,7 +23,7 @@ Now click on Add Wallet.  Note: the “Preview” button at that bottom.
 
 
 Here you can either create a new wallet or restore from an existing wallet
-Note: you can use an existing mainnet wallet restore phrase to restore from if you like. It will be its own wallet on the preview testnet. 
+* Note: you can use an existing mainnet wallet restore phrase to restore from if you like. It will be its own wallet on the preview testnet. 
 
 ![image8](https://user-images.githubusercontent.com/97716470/227995927-4f4a321d-bf92-4b16-adac-efb3710e51de.png)
 

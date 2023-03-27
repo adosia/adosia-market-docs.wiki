@@ -1,8 +1,6 @@
 # Install Eternl Wallet extension
 Install the Eternl Chrome Extension: https://chrome.google.com/webstore/detail/eternl/kmhcihpebfmpgmihbkipmjlmmioameka 
 
-***
-
 ## Switch to Preview network
 
 Click on the Mainnet icon on the bottom right side of the screen

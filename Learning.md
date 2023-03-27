@@ -14,11 +14,11 @@ If generating from organic modeling software, make sure your vector resolution i
 The website includes a link to a GLB generator for STL files. \
 ![image](https://user-images.githubusercontent.com/97716470/228017597-e5244d09-4825-417c-b9e4-a264a0e579d2.png)
 ### STL File
-STL files can be exported from most CAD and organic modelling software.  \
+STL files can be exported from most CAD and organic modelling software.  
 
 * Our recommended software for dimensional CAD is Fusion 360. They have a free hobbyist license https://www.autodesk.com/products/fusion-360/personal
 * Our recommended software for organic modelling is Blender https://www.blender.org/
-\
+
 
 Both of these programs have some of the largest online communities with countless tutorials and video's to get started learning. 
 

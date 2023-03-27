@@ -1,5 +1,27 @@
 # Tutorials and How-Tos
 ## Create files for uploading to IPFS
+You need at least three files to upload to the marketplace for each design. 
+* PNG/JPG image - acts as the thumbnail
+* GLB file - A 3D viewer that rotates and gives greater detail of the design
+* STL file - one of more files that are the files a 3D printer operator needs to print the design
+### PNG/JPG File
+
+The PNG/JPG should be as close to 500px X 500px in size. you can use any screen copying or built in image generator. 
+### GLB File
+
+The GLB file can be directly generated from most organic modeling or CAD software. \
+If generating from organic modeling software, make sure your vector resolution is as low as possible while still maintaining detail. This keeps the file size small for faster uploading and processing time on the website. \
+The website includes a link to a GLB generator for STL files. \
+![image](https://user-images.githubusercontent.com/97716470/228017597-e5244d09-4825-417c-b9e4-a264a0e579d2.png)
+### STL File
+STL files can be exported from most CAD and organic modelling software.  \
+
+* Our recommended software for dimensional CAD is Fusion 360. They have a free hobbyist license https://www.autodesk.com/products/fusion-360/personal
+* Our recommended software for organic modelling is Blender https://www.blender.org/
+\
+
+Both of these programs have some of the largest online communities with countless tutorials and video's to get started learning. 
+
 
 ## Uploading files to IPFS
 

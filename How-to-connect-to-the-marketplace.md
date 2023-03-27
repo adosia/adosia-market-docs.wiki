@@ -1,8 +1,8 @@
 # Install Eternl Wallet extension
 We recommend using Eternl Wallet for it's advanced features and widespread use in the Cardano Ecosystem.
-Chrome extension: https://chrome.google.com/webstore/detail/eternl/kmhcihpebfmpgmihbkipmjlmmioameka
-Eternl LinkTree: https://linktr.ee/eternlwallet
-Eternl Twitter: https://twitter.com/eternlwallet
+* Chrome extension: https://chrome.google.com/webstore/detail/eternl/kmhcihpebfmpgmihbkipmjlmmioameka
+* Eternl LinkTree: https://linktr.ee/eternlwallet
+* Eternl Twitter: https://twitter.com/eternlwallet
 
 ## Switch to Preview network
 

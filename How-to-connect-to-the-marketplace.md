@@ -1,9 +1,9 @@
-# How to set up a new Eternal Wallet for the testnet 
+# Install Eternl Wallet extension
 Install the Eternl Chrome Extension: https://chrome.google.com/webstore/detail/eternl/kmhcihpebfmpgmihbkipmjlmmioameka 
 
 ***
 
-# Switch to Pre-Production network
+## Switch to Preview network
 
 Click on the Mainnet icon on the bottom right side of the screen
 
@@ -28,7 +28,7 @@ Note: you can use an existing mainnet wallet restore phrase to restore from if y
 
 
 
-## Create a new wallet
+### Create a new wallet
 Click on: Create wallet
 
 ![image9](https://user-images.githubusercontent.com/97716470/227996027-289a5e6c-16a1-4301-85da-b4adc40c8e66.png)
@@ -65,7 +65,7 @@ After you complete confirmation of the recovery phases.  You are ready to go.
 
 
 
-## Restore an existing wallet
+### Restore an existing wallet
 
 Select the amount of words your restore phrase consists of.  Click next. 
 
@@ -108,7 +108,7 @@ Click on the address to copy it.
 
 
 
-# Get Test ADA
+## Get Test ADA
 Go to: [Testnets faucet (cardano.org)](https://docs.cardano.org/cardano-testnet/tools/faucet)
 
 -Make sure Preview Testnet is selected.

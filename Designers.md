@@ -6,6 +6,11 @@ In our MVP you are able to add designs that are self hosted via the IPFS protoco
 
 Post MVP will provide a direct upload option to the site.
 
+### Create Your Profile
+Upload an image for your profile, set your name, and set your preferred contact email.
+
+Post MVP you will be able to further expand your profile.
+
 ### Create or Join a Guild
 As part of the fund 9 proposal, you will be able to join, or create a guild as a designer, to better control the intellectual property and the product output of the designs.
 

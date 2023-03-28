@@ -4,7 +4,7 @@ You need at least three files to upload to the marketplace for each design.
 * STL file - one of more files that are the files a 3D printer operator needs to print the design
 ### PNG/JPG File
 
-The PNG/JPG should be as close to 500px X 500px in size. you can use any screen copying or built in image generator. 
+The PNG/JPG should be close to 500px X 500px in size. you can use any screen copying or built in image generator. 
 ### GLB File
 
 The GLB file can be directly generated from most organic modeling or CAD software. \

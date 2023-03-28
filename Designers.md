@@ -4,7 +4,12 @@ As a designer, you will need to connect your wallet to the Adosia Marketplace. W
 ### Upload a Design
 In our MVP you are able to add designs that are self hosted via the IPFS protocol. Instructions are [here](https://github.com/adosia/adosia-market-docs/wiki/Using-IPFS).
 
-### Join a Guild
+Post MVP will provide a direct upload option to the site.
+
+### Create or Join a Guild
+As part of the fund 9 proposal, you will be able to join, or create a guild as a designer, to better control the intellectual property and the product output of the designs.
+
+![Designer Setup Screen](https://cdn.discordapp.com/attachments/973561412058222623/1090298347253944421/Adosia_Marketplace___Onboarding__Designer_Setup.png)
 
 ### 
 

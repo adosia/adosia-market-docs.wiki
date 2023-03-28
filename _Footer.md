@@ -14,4 +14,6 @@
 
 Special thanks to all who have contributed. Please add your Github handle below if you have contributed to the WIKI.
 
+* [Caleb](https://github.com/calebhataj)
+* [Latheesan K](https://github.com/latheesan-k)
 * [Lloyd Duhon](https://github.com/LloydDuhon)

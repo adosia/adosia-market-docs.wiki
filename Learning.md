@@ -11,6 +11,10 @@
 
 # Catalyst Milestones
 
+### Fund 8
+
+[Closeout Video](https://youtu.be/T6ShNTFMvgg)
+
 ### Adosia Marketplace
 
 [Catalyst Milestone 1](https://youtu.be/4xOMAIx68OA)

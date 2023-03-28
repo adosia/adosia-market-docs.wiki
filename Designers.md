@@ -11,7 +11,10 @@ As part of the fund 9 proposal, you will be able to join, or create a guild as a
 
 ![Designer Setup Screen](https://cdn.discordapp.com/attachments/973561412058222623/1090298347253944421/Adosia_Marketplace___Onboarding__Designer_Setup.png)
 
-### 
+### Transfer Design Rights
+As part of the fund 9 proposal, you will be able to transfer the rights to a design to another wallet.
+
+![Managing IP Rights](https://cdn.discordapp.com/attachments/973561412058222623/1090298983215267850/Adosia_Marketplace___Managing_IP_Rights.png)
 
 
 If you prefer to watch a video, the entire process is available in our [End to End Explainer Video](https://youtu.be/bTRtypOh3Mo).

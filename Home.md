@@ -1,4 +1,4 @@
-Welcome to the adosia-market-docs wiki!
+# Welcome to Adosia
 
 Adosia is a revolutionary decentralized Manufacturing Platform that provides economic opportunities for creators, hobbyists, and small business manufacturers. With its innovative technology, Adosia enables users to monetize their creativity, craftsmanship and entrepreneurial spirit. By leveraging blockchain technology, Adosia is allowing a new wave of economic freedom and prosperity, providing a platform for individuals to create, share, and sell products directly to the public.
 

@@ -7,3 +7,11 @@
 [YouTube](https://www.youtube.com/@adosia)
 [Pinterest](http://www.pinterest.com/Adosia_IO)
 [Discord](https://discord.gg/keK2a6JjGB)
+
+### Contributions
+
+[How to Contribute](https://github.com/adosia/adosia-market-docs/wiki/How-To-Contribute)
+
+Special thanks to all who have contributed. Please add your Github handle below if you have contributed to the WIKI.
+
+* [Lloyd Duhon](https://github.com/LloydDuhon)

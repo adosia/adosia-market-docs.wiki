@@ -1,6 +1,14 @@
 Printer Operators are responsible for bidding on purchased designs and fulfilling customer print orders.  
 
 ### Bid to Print
+Click on "Start Printing" to view current print orders potential customers have placed on the marketplace. 
+![image](https://user-images.githubusercontent.com/97716470/228400641-ccbdb3b4-66b7-4792-8c9a-b3b225221a5b.png)
+
+From this page 3D Printer operators can view job requests based on category type. \
+Operators can see at a glance how many offers are currently placed on each job.\
+Click on a request to view more information and place a bid. 
+
+
 
 ### Accept Print Job
 

@@ -14,10 +14,41 @@ The ITN will be divided into 7 phases, each phase lasting approximately 1 month.
 * How to complete a bug/issue report (Link TBD) 
 * [Join the Adosia Network on discord](https://discord.gg/keK2a6JjGB) 
 
-### Eligibility:
+### Eligibility
 * Must have a valid Cardano wallet
 * Must have a computer with internet access
 * Good to have a basic understanding of 3D printing
 * Good to have a basic understanding of IPFS
 * Good to have a basic understanding of 3D modeling
 
+### ITN Phases
+ITN Phases:
+1st phase: 4/3/2023
+
+* Phase 1 - Testing: Start Selling (15k ADO total per tester; 3k ADO per upload) 
+** Connecting Wallet 
+** Type of wallet 
+** Experience connecting wallet to Adosia Marketplace
+** Upload New Design 
+** Use different categories
+** Create Design name
+** Upload Thumbnail image
+** Upload GLB Model
+** Upload STL files
+** Use a different wallet for each upload
+* Phase 1 - Bug Bounty (max 50k ADO per user)
+** Low-Threat - 1000 ADO
+** Medium-Threat - 5000 ADO
+** High-Threat - 25,000 ADO
+* 2nd phase: Date TBD
+** Marketplace- Customer Ux
+* 3rd phase: Date TBD
+** Start Printing 
+* 4th phase: Date TBD
+** V2 of phase 1
+* 5th phase: Date TBD
+V2 of phase 2
+6th phase: TBD
+V2 of phase 3
+7th Phase: TBD
+Open Source Design  

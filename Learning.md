@@ -4,6 +4,8 @@
 
 [Create files for uploading to IPFS](https://github.com/adosia/adosia-market-docs/wiki/Using-IPFS)
 
+[Incentivized Test Net Resources](https://github.com/adosia/adosia-market-docs/wiki/Incentivized-Test-Net-Resources)
+
 # Explainer Videos
 
 [End to End Walkthrough](https://youtu.be/bTRtypOh3Mo)

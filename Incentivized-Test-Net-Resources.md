@@ -7,6 +7,10 @@ The main objective of the Incentivized Test Net (ITN) is to improve the overall 
 ### Description
 The ITN will be divided into 7 phases, each phase lasting approximately 1 month. Each phase will involve a series of tasks followed by an observation report at the end.
 
+### Resources
+[ITN Feedback Form](https://forms.gle/fY1GGxBpE6Uu5koj9)
+[Bug Report Form](https://forms.gle/Q1yfKrgVQtQMaMteA)
+
 ### Get Started in the ITN
 * [Connect Wallet- Preview Network](https://github.com/adosia/adosia-market-docs/wiki/How-to-connect-to-the-marketplace)
 * [Load Test Ada (TAda) in wallet](https://docs.cardano.org/cardano-testnet/tools/faucet)

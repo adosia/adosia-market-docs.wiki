@@ -19,3 +19,9 @@ The Adosia Network Printer Operators play an important role in providing excepti
 ### [Learning](https://github.com/adosia/adosia-market-docs/wiki/Learning)
 
 ### [Features and Roadmap](https://github.com/adosia/adosia-market-docs/wiki/Features-and-Roadmap)
+
+# Incentivized Test Net
+The marketplace aims to expand our global network of professional 3D printer operators and designers, to deliver both worldwide access to unique products and provide economic opportunity to the operators and designers. The ITN will provide rewards for users to complete a series of tasks for each phase of our test plan.
+
+### Objective
+The main objective of the Incentivized TestNet (ITN) is to improve the overall experience and usability of Adosia’s Decentralized Manufacturing Marketplace.

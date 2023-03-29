@@ -13,3 +13,11 @@ The ITN will be divided into 7 phases, each phase lasting approximately 1 month.
 * Go to [Adosia.Market](https://adosia.market) 
 * How to complete a bug/issue report (Link TBD) 
 * [Join the Adosia Network on discord](https://discord.gg/keK2a6JjGB) 
+
+### Eligibility:
+* Must have a valid Cardano wallet
+* Must have a computer with internet access
+* Good to have a basic understanding of 3D printing
+* Good to have a basic understanding of IPFS
+* Good to have a basic understanding of 3D modeling
+

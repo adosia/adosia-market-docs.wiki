@@ -17,8 +17,10 @@ Designers play an essential role in creating 3D models that are suitable for pri
 The Adosia Network Printer Operators play an important role in providing exceptional 3D printing services to the customers, by ensuring timely delivery and high-quality prints. 
 
 ### [Learning](https://github.com/adosia/adosia-market-docs/wiki/Learning)
+Check out user generated content to help you get up to speed quickly.
 
 ### [Features and Roadmap](https://github.com/adosia/adosia-market-docs/wiki/Features-and-Roadmap)
+Find out where we've been and where we're going.
 
 # Incentivized Test Net
 The marketplace aims to expand our global network of professional 3D printer operators and designers, to deliver both worldwide access to unique products and provide economic opportunity to the operators and designers. The ITN will provide rewards for users to complete a series of tasks for each phase of our test plan.

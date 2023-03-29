@@ -26,16 +26,16 @@ ITN Phases:
 1st phase: 4/3/2023
 
 * Phase 1 - Testing: Start Selling (15k ADO total per tester; 3k ADO per upload) 
-** Connecting Wallet 
-** Type of wallet 
-** Experience connecting wallet to Adosia Marketplace
-** Upload New Design 
-** Use different categories
-** Create Design name
-** Upload Thumbnail image
-** Upload GLB Model
-** Upload STL files
-** Use a different wallet for each upload
+1. Connecting Wallet 
+2. Type of wallet 
+3. Experience connecting wallet to Adosia Marketplace
+4. Upload New Design 
+5. Use different categories
+6. Create Design name
+7. Upload Thumbnail image
+8. Upload GLB Model
+9. Upload STL files
+10. Use a different wallet for each upload
 * Phase 1 - Bug Bounty (max 50k ADO per user)
 ** Low-Threat - 1000 ADO
 ** Medium-Threat - 5000 ADO

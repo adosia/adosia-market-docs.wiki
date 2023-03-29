@@ -22,10 +22,8 @@ The ITN will be divided into 7 phases, each phase lasting approximately 1 month.
 * Good to have a basic understanding of 3D modeling
 
 ### ITN Phases
-ITN Phases:
-1st phase: 4/3/2023
 
-* Phase 1 - Testing: Start Selling (15k ADO total per tester; 3k ADO per upload) 
+* Phase 1 4/3/2023 - Testing: Start Selling (15k ADO total per tester; 3k ADO per upload) 
 1. Connecting Wallet 
 2. Type of wallet 
 3. Experience connecting wallet to Adosia Marketplace
@@ -36,19 +34,48 @@ ITN Phases:
 8. Upload GLB Model
 9. Upload STL files
 10. Use a different wallet for each upload
+
 * Phase 1 - Bug Bounty (max 50k ADO per user)
 1. Low-Threat - 1000 ADO
 2. Medium-Threat - 5000 ADO
 3. High-Threat - 25,000 ADO
+
 * 2nd phase: Date TBD
 1. Marketplace- Customer Ux
+
 * 3rd phase: Date TBD
 1. Start Printing 
+
 * 4th phase: Date TBD
 1. V2 of phase 1
+
 * 5th phase: Date TBD
 1. V2 of phase 2
+
 * 6th phase: Date TBD
 1. V2 of phase 3
+
 * 7th Phase: TBD
 1. Open Source Design Mainnet Bounty
+
+### Rewards:
+
+In order to receive ADO token rewards, participants must:
+
+1. Complete all tasks within the test phase time frame
+2. Complete and submit the observation report
+3. Bonus: Participants are eligible to earn extra ADO tokens by reporting bugs in the testnet using the Bug Report Form.
+
+ADO token rewards will be paid out at the end of each phase.
+Dedicated ADO tokens for ITN rewards:
+
+We are dedicated to providing 250 million ADO tokens for the ITN.
+
+* 35mil per phase for the first six phases distributed as follows:
+* 30mil for testing (amount divided by testnet users who….
+* 5mil bug reporting (extra rewards for users who submit bugs)
+
+### 40mil ADO  will be awarded in phase 7
+
+Tokens will be awarded for uploading open source designs
+

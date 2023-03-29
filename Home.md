@@ -27,4 +27,4 @@ The marketplace aims to expand our global network of professional 3D printer ope
 The main objective of the Incentivized Test Net (ITN) is to improve the overall experience and usability of Adosia’s Decentralized Manufacturing Marketplace.
 
 ### Description
-The ITN will be divided into 7 phases, each phase lasting approximately 1 month. Each phase will involve a series of tasks followed by an observation report at the end. View all Incentivized Test Net Resources.
+The ITN will be divided into 7 phases, each phase lasting approximately 1 month. Each phase will involve a series of tasks followed by an observation report at the end. View all [Incentivized Test Net Resources](https://github.com/adosia/adosia-market-docs/wiki/Incentivized-Test-Net-Resources).

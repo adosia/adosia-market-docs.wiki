@@ -37,18 +37,18 @@ ITN Phases:
 9. Upload STL files
 10. Use a different wallet for each upload
 * Phase 1 - Bug Bounty (max 50k ADO per user)
-** Low-Threat - 1000 ADO
-** Medium-Threat - 5000 ADO
-** High-Threat - 25,000 ADO
+1. Low-Threat - 1000 ADO
+2. Medium-Threat - 5000 ADO
+3. High-Threat - 25,000 ADO
 * 2nd phase: Date TBD
-** Marketplace- Customer Ux
+1. Marketplace- Customer Ux
 * 3rd phase: Date TBD
-** Start Printing 
+1. Start Printing 
 * 4th phase: Date TBD
-** V2 of phase 1
+1. V2 of phase 1
 * 5th phase: Date TBD
-V2 of phase 2
-6th phase: TBD
-V2 of phase 3
-7th Phase: TBD
-Open Source Design  
+1. V2 of phase 2
+* 6th phase: Date TBD
+1. V2 of phase 3
+* 7th Phase: TBD
+1. Open Source Design Mainnet Bounty

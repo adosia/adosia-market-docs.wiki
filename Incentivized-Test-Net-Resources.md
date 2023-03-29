@@ -69,7 +69,7 @@ In order to receive ADO token rewards, participants must:
 ADO token rewards will be paid out at the end of each phase.
 Dedicated ADO tokens for ITN rewards:
 
-We are dedicated to providing 250 million ADO tokens for the ITN.
+**We have allocated 250 million ADO tokens for the ITN.**
 
 * 35mil per phase for the first six phases distributed as follows:
 * 30mil for testing (amount divided by testnet users who….

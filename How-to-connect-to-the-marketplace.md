@@ -119,7 +119,7 @@ Go back to your wallet.  Now you should have test ADA in your wallet after a few
 # Enable wallet for Dapp connections
 
 Click the Dapp connection button in red to enable this wallet for dapp connections. \
-![image22](https://user-images.githubusercontent.com/97716470/227998745-8b16c938-87fb-4ff4-bff9-effd8a0e20d5.png)
+![image](https://user-images.githubusercontent.com/97716470/229555843-0c4d37f6-451b-4a61-a52c-e0f030c8944b.png)
 
 # Connect to Adosia testnet marketplace 
 * Go to (https://adosia.market/)

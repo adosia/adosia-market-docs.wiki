@@ -37,7 +37,11 @@ The ITN will be divided into 7 phases, each phase lasting approximately 1 month.
 7. Upload Thumbnail image
 8. Upload GLB Model
 9. Upload STL files
-10. Use a different wallet for each upload
+10. Use a different wallet for each upload \
+Example: \
+-Create a testnet wallet with Eternl, do an upload, submit form mentioned above - Earn 3K ADO Tokens \
+-Restore the same wallet to Gero testnet wallet, do an upload, submit form - earn an additional 3K ADO Tokens. \
+-If you do this with 5 different wallets, you've maxed out your potential "Start selling" rewards for this phase. 
 
 * **Phase 1 - Bug Bounty (max 50k ADO per user)**
 1. Low-Threat - 1000 ADO

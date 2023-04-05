@@ -77,7 +77,8 @@ Click save. \
 Now you have your wallet set up and ready for test preview. \
 ![image11](https://user-images.githubusercontent.com/97716470/227997544-545fd0e5-11d8-4ba1-bb97-8c862a53eef5.png)
 
-
+## Gero Wallet Preview link
+[Gero Wallet - Preview network](https://chrome.google.com/webstore/detail/gerowallet-preview/iifeegfcfhlhhnilhfoeihllenamcfgc)
 
 
 # How to get Test ADA 

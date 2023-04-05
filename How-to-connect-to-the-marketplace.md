@@ -86,16 +86,34 @@ Link to chrome extension: [Gero Wallet - Preview network](https://chrome.google.
 Nami can switch to the preview network easily in the settings. \
 Click the avatar in the top right\
 Then click settings\
-![image](https://user-images.githubusercontent.com/97716470/230150792-32ea1286-e14f-4fb5-8caa-60384ee7d832.png)\
+![image](https://user-images.githubusercontent.com/97716470/230150792-32ea1286-e14f-4fb5-8caa-60384ee7d832.png)
 
 Select "network" \
-![image](https://user-images.githubusercontent.com/97716470/230151035-f553b672-b5e2-4664-8381-a95ec864cabb.png) \
+![image](https://user-images.githubusercontent.com/97716470/230151035-f553b672-b5e2-4664-8381-a95ec864cabb.png) 
 
 Select "preview" in the dropdown select \
 ![image](https://user-images.githubusercontent.com/97716470/230151237-a39171c8-09a4-4f2b-8e37-00a267c2cf34.png) \
 \
 Note: Nami uses the same restore phrase as your mainnet wallet, but it's now on preview network. No need to restore or create a new wallet. 
 
+# Flint Wallet Preview setup
+with the flint wallet interface open, select the wallet icon in the top right. \
+![image](https://user-images.githubusercontent.com/97716470/230169712-2e0b071d-8cff-4b78-942d-ea110afe4e42.png)
+
+Select "Add wallet" \
+![image](https://user-images.githubusercontent.com/97716470/230169923-e61c7994-f206-4f9a-824c-44380b800e4c.png)\
+A new tab will appear in your browser. 
+
+Select "Testnet" \
+![image](https://user-images.githubusercontent.com/97716470/230170096-944d44b0-86c0-4723-86fb-c492ab9ee86e.png) \
+Confirm on the next window \
+
+Here you can either create a new wallet or restore an existing one. Since I already created a wallet in Eternl, I will use that same secret recovery phrase here. \
+![image](https://user-images.githubusercontent.com/97716470/230170435-205da292-1eff-4518-bb3b-bca8ba147607.png) 
+
+Enter your restore phrase, create a spending password, and select "restore my wallet" \
+![image](https://user-images.githubusercontent.com/97716470/230170856-0dde3cdc-6401-47c1-8e63-d4e6b4050316.png) \
+You can create an app passcode if you like.  I choose not too for convenience sake. 
 
 
 

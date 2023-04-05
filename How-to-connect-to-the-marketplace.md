@@ -77,8 +77,26 @@ Click save. \
 Now you have your wallet set up and ready for test preview. \
 ![image11](https://user-images.githubusercontent.com/97716470/227997544-545fd0e5-11d8-4ba1-bb97-8c862a53eef5.png)
 
-## Gero Wallet Preview link
-[Gero Wallet - Preview network](https://chrome.google.com/webstore/detail/gerowallet-preview/iifeegfcfhlhhnilhfoeihllenamcfgc)
+# Gero Wallet Preview link
+Gero wallet uses a completely different extension for accessing the preview network. There is no in wallet setting to change it. \
+
+Link to chrome extension: [Gero Wallet - Preview network](https://chrome.google.com/webstore/detail/gerowallet-preview/iifeegfcfhlhhnilhfoeihllenamcfgc)
+
+# Nami Wallet Preview network
+Nami can switch to the preview network easily in the settings. \
+Click the avatar in the top right\
+Then click settings\
+![image](https://user-images.githubusercontent.com/97716470/230150792-32ea1286-e14f-4fb5-8caa-60384ee7d832.png)\
+
+Select "network" \
+![image](https://user-images.githubusercontent.com/97716470/230151035-f553b672-b5e2-4664-8381-a95ec864cabb.png) \
+
+Select "preview" in the dropdown select \
+![image](https://user-images.githubusercontent.com/97716470/230151237-a39171c8-09a4-4f2b-8e37-00a267c2cf34.png) \
+\
+Note: Nami uses the same restore phrase as your mainnet wallet, but it's now on preview network. No need to restore or create a new wallet. 
+
+
 
 
 # How to get Test ADA 

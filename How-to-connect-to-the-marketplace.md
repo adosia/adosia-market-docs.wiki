@@ -27,7 +27,7 @@ Here you can either create a new wallet or restore from an existing wallet
 
 
 
-### Create a new wallet
+Create a new wallet
 Click on: Create wallet \
 ![image9](https://user-images.githubusercontent.com/97716470/227996027-289a5e6c-16a1-4301-85da-b4adc40c8e66.png)
 
@@ -54,10 +54,7 @@ Confirm the 24 word recovery phase that was just written down.  \
 ![image25](https://user-images.githubusercontent.com/97716470/227997078-201ba948-6efd-48d9-92e5-0bf3fe278863.png) \
 After you complete confirmation of the recovery phases.  You are ready to go. 
 
-
-
-
-### Restore an existing wallet
+Restore an existing wallet
 
 Select the amount of words your restore phrase consists of.  Click next. \
 ![image30](https://user-images.githubusercontent.com/97716470/227997163-a53265d0-0312-44c0-96a2-edfd6515d5b3.png)

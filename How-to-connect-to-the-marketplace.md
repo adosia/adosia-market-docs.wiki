@@ -80,7 +80,7 @@ Gero wallet uses a completely different extension for accessing the preview netw
 Link to chrome extension: [Gero Wallet - Preview network](https://chrome.google.com/webstore/detail/gerowallet-preview/iifeegfcfhlhhnilhfoeihllenamcfgc)\
 Install the wallet extension and create or import a wallet. Connect to the marketplace as usual. 
 ## Nami Wallet Preview network
-Nami can switch to the preview network easily in the settings. \
+[Nami Wallet](https://chrome.google.com/webstore/detail/nami/lpfcbjknijpeeillifnkikgncikgfhdo?hl=en) can switch to the preview network easily in the settings. \
 Click the avatar in the top right\
 Then click settings\
 ![image](https://user-images.githubusercontent.com/97716470/230150792-32ea1286-e14f-4fb5-8caa-60384ee7d832.png)
@@ -94,7 +94,7 @@ Select "preview" in the dropdown select \
 Note: Nami uses the same restore phrase as your mainnet wallet, but it's now on preview network. No need to restore or create a new wallet. 
 
 ## Lode Wallet Preview setup
-[Click here to download the Lode wallet extension for chrome](https://chrome.google.com/webstore/detail/lodewallet/ikffplhknjhbfkgbhnionfklokakmknd/related) \
+[Lode Wallet download for Chrome](https://chrome.google.com/webstore/detail/lodewallet/ikffplhknjhbfkgbhnionfklokakmknd/related) \
 Lode wallet is almost exactly the same as changing to preview network in nami. \
 First import or create a normal Main Net wallet, and click the settings button in the top right. \
 ![image](https://user-images.githubusercontent.com/97716470/230381830-89138ca4-4050-465e-819e-528a2a21fe33.png)
@@ -106,7 +106,7 @@ Select "Preview" at the top and you're all set. \
 ![image](https://user-images.githubusercontent.com/97716470/230382182-e328c408-4175-4108-9db6-767723154756.png)
 
 ## Flint Wallet Preview setup
-with the flint wallet interface open, select the wallet icon in the top right. \
+with the [Flint Wallet](https://chrome.google.com/webstore/detail/flint-wallet/hnhobjmcibchnmglfbldbfabcgaknlkj?hl=en) interface open, select the wallet icon in the top right. \
 ![image](https://user-images.githubusercontent.com/97716470/230169712-2e0b071d-8cff-4b78-942d-ea110afe4e42.png)
 
 Select "Add wallet" \

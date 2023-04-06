@@ -1,11 +1,12 @@
-# Install Eternl Wallet extension
+# Wallet setups for Preview Network
+## Install Eternl Wallet extension
 We recommend using Eternl Wallet for it's advanced features and widespread use in the Cardano Ecosystem. \
 In order to interact with the marketplace the extension version of a wallet needs to be installed.
 * Chrome extension: https://chrome.google.com/webstore/detail/eternl/kmhcihpebfmpgmihbkipmjlmmioameka
 * Eternl LinkTree: https://linktr.ee/eternlwallet
 * Eternl Twitter: https://twitter.com/eternlwallet
 
-## Switch to Preview network
+### Switch to Preview network
 
 Click on the Mainnet icon on the bottom right side of the screen \
 ![image17](https://user-images.githubusercontent.com/97716470/227994611-97597b1d-44cb-4f0b-87fa-4260a560a88a.png)
@@ -15,7 +16,7 @@ Click on Preview Testnet \
 
 
 
-## Add or Create a Wallet
+### Add or Create a Wallet
 Now click on Add Wallet.  Note: the “Preview” button at that bottom. \
 ![image29](https://user-images.githubusercontent.com/97716470/227995793-006a7c7f-b630-43b2-9da5-62d3fbacf744.png)
 
@@ -77,12 +78,12 @@ Click save. \
 Now you have your wallet set up and ready for test preview. \
 ![image11](https://user-images.githubusercontent.com/97716470/227997544-545fd0e5-11d8-4ba1-bb97-8c862a53eef5.png)
 
-# Gero Wallet Preview link
+## Gero Wallet Preview link
 Gero wallet uses a completely different extension for accessing the preview network. There is no in wallet setting to change it. \
 
 Link to chrome extension: [Gero Wallet - Preview network](https://chrome.google.com/webstore/detail/gerowallet-preview/iifeegfcfhlhhnilhfoeihllenamcfgc)
 
-# Nami Wallet Preview network
+## Nami Wallet Preview network
 Nami can switch to the preview network easily in the settings. \
 Click the avatar in the top right\
 Then click settings\
@@ -96,7 +97,7 @@ Select "preview" in the dropdown select \
 \
 Note: Nami uses the same restore phrase as your mainnet wallet, but it's now on preview network. No need to restore or create a new wallet. 
 
-# Lode Wallet Preview setup
+## Lode Wallet Preview setup
 [Click here to download the Lode wallet extension for chrome](https://chrome.google.com/webstore/detail/lodewallet/ikffplhknjhbfkgbhnionfklokakmknd/related) \
 Lode wallet is almost exactly the same as changing to preview network in nami. \
 First import or create a normal Main Net wallet, and click the settings button in the top right. \
@@ -108,7 +109,7 @@ Select "Network Settings" \
 Select "Preview" at the top and you're all set. \
 ![image](https://user-images.githubusercontent.com/97716470/230382182-e328c408-4175-4108-9db6-767723154756.png)
 
-# Flint Wallet Preview setup
+## Flint Wallet Preview setup
 with the flint wallet interface open, select the wallet icon in the top right. \
 ![image](https://user-images.githubusercontent.com/97716470/230169712-2e0b071d-8cff-4b78-942d-ea110afe4e42.png)
 

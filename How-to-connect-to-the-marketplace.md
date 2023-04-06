@@ -77,7 +77,7 @@ Now you have your wallet set up and ready for test preview. \
 
 ## Gero Wallet Preview link
 Gero wallet uses a completely different extension for accessing the preview network. There is no in wallet setting to change it. \
-Link to chrome extension: [Gero Wallet - Preview network](https://chrome.google.com/webstore/detail/gerowallet-preview/iifeegfcfhlhhnilhfoeihllenamcfgc)
+Link to chrome extension: [Gero Wallet - Preview network](https://chrome.google.com/webstore/detail/gerowallet-preview/iifeegfcfhlhhnilhfoeihllenamcfgc)\
 Install the wallet extension and create or import a wallet. Connect to the marketplace as usual. 
 ## Nami Wallet Preview network
 Nami can switch to the preview network easily in the settings. \

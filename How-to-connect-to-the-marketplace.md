@@ -113,7 +113,24 @@ Here you can either create a new wallet or restore an existing one. Since I alre
 
 Enter your restore phrase, create a spending password, and select "restore my wallet" \
 ![image](https://user-images.githubusercontent.com/97716470/230170856-0dde3cdc-6401-47c1-8e63-d4e6b4050316.png) \
-You can create an app passcode if you like.  I choose not too for convenience sake. 
+You can create an app passcode if you like.  I choose not too for convenience sake. \
+
+Once the wallet loads, scroll all the way down on the main page. The preview network is not added by default.  \
+Click "Add to account" under "Preview Cardano" \
+![image](https://user-images.githubusercontent.com/97716470/230373733-0e69a1e5-bb24-4ea1-82ff-be198d00fac4.png) \
+Sign with your password to confirm. 
+
+Once it loads we can now see the balance of tADA on the preview network. \
+![image](https://user-images.githubusercontent.com/97716470/230374027-0e2a8887-dd10-419f-8c48-3d98ee659ecf.png) 
+
+Now when you connect to the marketplace using Flint, you must select the Preview Account. \
+Click on the select box. 
+![image](https://user-images.githubusercontent.com/97716470/230374385-4375807f-1424-4bd2-beb5-84108a1f59a5.png) \
+
+Scroll down and select "Account #1 (preview)" under the Testnet wallet. \
+![image](https://user-images.githubusercontent.com/97716470/230374680-5add9202-ebf0-44f6-af95-bb642acdf06e.png)
+\
+Click "confirm", sign the connection message, and you're all set.
 
 
 
@@ -125,9 +142,7 @@ Go to your wallet, click on receive. \
 
 
 Click on the address to copy it. \
-![image19](https://user-images.githubusercontent.com/97716470/227997838-2f8f5a38-87f0-437f-a23c-831280a12593.png)
-
-
+![image19](https://user-images.githubusercontent.com/97716470/227997838-2f8f5a38-87f0-437f-a23c-831280a12593.png) \
 
 ## Get Test ADA
 Go to: [Testnets faucet (cardano.org)](https://docs.cardano.org/cardano-testnet/tools/faucet)

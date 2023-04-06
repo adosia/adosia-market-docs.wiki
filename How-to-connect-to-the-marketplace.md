@@ -96,6 +96,18 @@ Select "preview" in the dropdown select \
 \
 Note: Nami uses the same restore phrase as your mainnet wallet, but it's now on preview network. No need to restore or create a new wallet. 
 
+# Lode Wallet Preview setup
+[Click here to download the Lode wallet extension for chrome](https://chrome.google.com/webstore/detail/lodewallet/ikffplhknjhbfkgbhnionfklokakmknd/related) \
+Lode wallet is almost exactly the same as changing to preview network in nami. \
+First import or create a normal Main Net wallet, and click the settings button in the top right. \
+![image](https://user-images.githubusercontent.com/97716470/230381830-89138ca4-4050-465e-819e-528a2a21fe33.png)
+
+Select "Network Settings" \
+![image](https://user-images.githubusercontent.com/97716470/230381987-cef947ed-603f-44ae-8ead-04684424d7f5.png)
+
+Select "Preview" at the top and you're all set. \
+![image](https://user-images.githubusercontent.com/97716470/230382182-e328c408-4175-4108-9db6-767723154756.png)
+
 # Flint Wallet Preview setup
 with the flint wallet interface open, select the wallet icon in the top right. \
 ![image](https://user-images.githubusercontent.com/97716470/230169712-2e0b071d-8cff-4b78-942d-ea110afe4e42.png)
@@ -124,14 +136,13 @@ Once it loads we can now see the balance of tADA on the preview network. \
 ![image](https://user-images.githubusercontent.com/97716470/230374027-0e2a8887-dd10-419f-8c48-3d98ee659ecf.png) 
 
 Now when you connect to the marketplace using Flint, you must select the Preview Account. \
-Click on the select box. 
+Click on the select box. \
 ![image](https://user-images.githubusercontent.com/97716470/230374385-4375807f-1424-4bd2-beb5-84108a1f59a5.png) \
 
 Scroll down and select "Account #1 (preview)" under the Testnet wallet. \
 ![image](https://user-images.githubusercontent.com/97716470/230374680-5add9202-ebf0-44f6-af95-bb642acdf06e.png)
 \
 Click "confirm", sign the connection message, and you're all set.
-
 
 
 # How to get Test ADA 
@@ -166,8 +177,6 @@ Look for the confirmation. \
 
 Go back to your wallet.  Now you should have test ADA in your wallet after a few minutes. \
 ![image15](https://user-images.githubusercontent.com/97716470/227998656-767f232d-a737-4fb0-9995-64de5bab95eb.png)
-
-
 
 # Enable wallet for Dapp connections
 

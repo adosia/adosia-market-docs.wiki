@@ -50,7 +50,7 @@ Example: \
 
 * **2nd phase: 5/8/2023**
 Testing: Start Selling 
-1. Find 3d item
+1. Find item on marketplace
 > * Describe path taken
 > * Like item
 > * View GBL (rotating image) of design
@@ -59,7 +59,7 @@ Testing: Start Selling
 > * Describe path taken
 > * Like item
 > * View GBL (rotating image) of design
-> * Buy 3D item
+> * Buy the item
 3. Use a different wallet for each upload
 
 

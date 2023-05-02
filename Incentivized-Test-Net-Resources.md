@@ -48,8 +48,28 @@ Example: \
 2. Medium-Threat - 5000 ADO
 3. High-Threat - 25,000 ADO
 
-* **2nd phase: Date TBD**
-1. Marketplace- Customer Ux
+* **2nd phase: 5/8/2023**
+Testing: Start Selling 
+1. Find 3d item
+> * Describe path taken
+> * Like item
+> * View GBL (rotating image) of design
+> * Buy 3D item
+2. Find a (different) second item of your choice
+> * Describe path taken
+> * Like item
+> * View GBL (rotating image) of design
+> * Buy 3D item
+3. Use a different wallet for each upload
+
+
+* **Phase 2 - Bug Bounty (max 50k ADO per user)** \
+-Low-Threat - 1000 ADO \
+-Medium-Threat - 5000 ADO \
+-High-Threat - 25,000 ADO 
+
+* **Marketplace- Customer UX Feedback**
+
 
 * **3rd phase: Date TBD**
 1. Start Printing 
@@ -74,7 +94,8 @@ In order to receive ADO token rewards, participants must:
 2. Complete and submit the observation report
 3. Bonus: Participants are eligible to earn extra ADO tokens by reporting bugs in the testnet using the Bug Report Form.
 
-ADO token rewards will be paid out at the end of each phase.
+ADO token rewards will be paid out at the end of the test net phase.
+A document will be provided for participants to keep track of their rewards (by wallet address) for each phase. 
 Dedicated ADO tokens for ITN rewards:
 
 **We have allocated 250 million ADO tokens for the ITN.**

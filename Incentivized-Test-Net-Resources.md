@@ -49,7 +49,7 @@ Example: \
 3. High-Threat - 25,000 ADO
 
 * **2nd phase: 5/8/2023**
-Testing: Start Selling 
+Testing: Making Purchases
 1. Find item on marketplace
 > * Describe path taken
 > * Like item

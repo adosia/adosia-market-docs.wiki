@@ -8,6 +8,11 @@ The main objective of the Incentivized Test Net (ITN) is to improve the overall 
 The ITN will be divided into 7 phases, each phase lasting approximately 1 month. Each phase will involve a series of tasks followed by an observation report at the end.
 
 ### Resources
+Phase 2 (Begins May 8)
+*[ITN Feedback Form](https://forms.gle/snpfgwDhfVC41bTt7)
+*[Bug Report Form](https://forms.gle/1EUHujF7mbcGVckK8)
+
+Phase 1 (Ended April 30)
 * [ITN Feedback Form](https://forms.gle/fY1GGxBpE6Uu5koj9)
 * [Bug Report Form](https://forms.gle/Q1yfKrgVQtQMaMteA)
 

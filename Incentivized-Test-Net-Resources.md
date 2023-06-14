@@ -76,8 +76,26 @@ Testing: Making Purchases
 * **Marketplace- Customer UX Feedback**
 
 
-* **3rd phase: Date TBD**
-1. Start Printing 
+* **3rd phase: 6/14/23**
+**Start Printing** 
+* Locate a print job with an open offer
+* Make a print offer 
+> * Select an amount of ADA to complete the print
+> * Select a date for delivery
+> * Download file
+*Print Offers 
+> * Remove order
+> * “Set as Shipped” once an offer has been accepted
+* Purchase Orders
+> *Awaiting offers 
+> *Offers received 
+> *Accept offer 
+
+
+* **Phase 3 - Bug Bounty (max 50k ADO per user)** \
+-Low-Threat - 1000 ADO \
+-Medium-Threat - 5000 ADO \
+-High-Threat - 25,000 ADO 
 
 * **4th phase: Date TBD**
 1. V2 of phase 1

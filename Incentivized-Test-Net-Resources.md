@@ -9,7 +9,7 @@ The ITN will be divided into 7 phases, each phase lasting approximately 1 month.
 
 ### Resources
 Phase 3 (Begins June 14)
-*[ITN Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSfVbUUKyQs5NFYpJzHPXVMCKAGFIAjj3aAiAIVWpsPLcryT5w/viewform?usp=sf_link)
+* [ITN Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSfVbUUKyQs5NFYpJzHPXVMCKAGFIAjj3aAiAIVWpsPLcryT5w/viewform?usp=sf_link)
 
 Phase 2 (Begins May 8)
 * [ITN Feedback Form](https://forms.gle/snpfgwDhfVC41bTt7)

@@ -80,7 +80,7 @@ Testing: Making Purchases
 
 
 * **3rd phase: 6/14/23**
-**Start Printing** 
+**Start Printing - (30k ADO total per tester; 3k ADO per upload)** 
 * Locate a print job with an open offer
 * Make a print offer 
 > * Select an amount of ADA to complete the print

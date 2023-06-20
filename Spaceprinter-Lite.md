@@ -5,3 +5,5 @@ The spaceprinter lite tool exists behind every transaction from the [adosia.mark
 To see a video of our github commits and a brief explainer go to [YouTube](https://youtu.be/fwPlTXMFbkk)
 
 To check out our workflow you can view the [Figma board](https://www.figma.com/file/cPBkeVomYAXekL3ELwCjKF/Adosia-%7C-Space-Printer-Light?type=design&node-id=0%3A1&t=5oRQ23o7ObPZFQBi-1)
+
+To understand the user journey for Spaceprinter Lite go to [YouTube](https://youtu.be/IFAR2b-xENU)
